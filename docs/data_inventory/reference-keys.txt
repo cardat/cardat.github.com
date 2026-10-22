@@ -259,6 +259,8 @@ biosmoke_ucrh_extended_farhad_2017
 biosmoke_ucrh_extended_farhad_check_grantw
 biosmoke_ucrh_extended_farhad_june_2015
 biosmoke_ucrh_extended_van_buskirk_2020
+bitre_national_freight_data
+bitre_vehicle_speed_and_congestion_2021_2022
 bushfire_life_and_house_loss
 bushfire_life_and_house_loss_national_1901_2011
 bushfire_progression
@@ -290,6 +292,9 @@ cc_nsw_narclim
 cc_nsw_narclim_1_0
 cc_nsw_narclim_1_5
 cc_nsw_narclim_2_0
+ciesin_gridded_population
+ciesin_adj_population_count_global_2020_v4_11
+ciesin_adj_population_count_mys_2020_v4_11
 climate_and_weather_bom
 annual_mean_daily_average_temperature_1960_1991
 annual_mean_rainfall_1981_2010
@@ -412,6 +417,9 @@ nasa_modis_burnt_area_2020
 nasa_modis_burnt_area_2021_2024
 fmi_silam_ctm
 silam_ctm_fire_related_pm25_2003_2023
+gadm_global_administrative_areas
+gadm_404_global
+gadm_404_mys
 gbd_ghdx
 gbd_australia_2016
 geo_hotspot
@@ -646,8 +654,6 @@ psma_roads_fr_lk_2013_2019
 uk_biobank_gasparrini_analysis
 uk_biobank_synthetic_dataset
 ukb-pm25deathlong
-un_wpp_pop_grids
-un_wpp_adjusted_population_count_v4_11
 us_navy_research_laboratory
 naaps_pm25_smoke_forecast_2000_2020
 naaps_reanalysis_aod_2003_2019
