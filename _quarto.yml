@@ -6,12 +6,12 @@ project:
 
 website:
   ## ANNOUNCEMENT BAR (shows on all pages)
-  # announcement:
-  #   icon: info-circle-fill
-  #   dismissable: false # true or false
-  #   content: "**Due to staff absence, response to enquiries may be delayed. Expected return in Jan 2027.**"
-  #   type: warning # primary, secondary, success, danger, warning, info, light, dark
-  #   position: below-navbar # below-navbar or above-navbar
+  announcement:
+    icon: info-square-fill
+    dismissable: false # true or false
+    content: "**Due to staff absence, response to enquiries will be delayed until early January.**"
+    type: primary # primary, secondary, success, danger, warning, info, light, dark
+    position: above-navbar # below-navbar or above-navbar
   
   title: "**CARDAT**"
   page-footer: 
